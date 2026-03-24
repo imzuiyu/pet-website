@@ -1,0 +1,247 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(white, rgb(255, 247, 238))
+}
+
+
+.nav {
+    margin: auto;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    padding: 7px 18px;
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+
+}
+
+.nav-item.active {
+    background-color: #ffe0e0;
+    /* 类似截图中百科按钮的背景色，可根据需要调整 */
+    color: black;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.box {
+    width: 1080px;
+    margin: 20px auto;
+    /* background-color: #9f6565; */
+    display: flex;
+    /* text-align: center; */
+}
+
+.content {
+    width: 700px;
+    margin: 0 auto;
+    border: 1px solid #cecece;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.content .head {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+
+.title p {
+    /* font-family: 'Comic Sans MS', cursive; */
+    margin: 5px 0;
+}
+
+.content a {
+    text-decoration: none;
+    color: gray;
+}
+
+
+.box .title .writor .a2 {
+    display: flex;
+    /* background-color: #ffe0e0; */
+    /* margin-right: 100px; */
+
+}
+
+.box .title h3 {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.box .title .writor {
+    margin-left: 7px;
+    display: flex;
+}
+
+.box .title .writor a p {
+    font-size: 13px;
+    display: block;
+    margin-left: 10px;
+}
+
+.writor .text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.text-container span {
+    white-space: nowrap;
+    /* 防止文本换行 */
+    overflow: hidden;
+    /* 隐藏超出部分 */
+    text-overflow: ellipsis;
+    /* 超出部分用省略号表示 */
+    max-width: 180px;
+    /* 根据实际情况调整最大宽度 */
+    font-size: 13px;
+    display: block;
+    margin-left: 10px;
+    color: gray;
+}
+
+.box .title p {
+    font-size: 13px;
+    margin-left: 10px;
+    color: gray;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.box .title .writor img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.word {
+    margin-top: 20px;
+    text-indent: 2em;
+}
+
+.word p {
+    display: block;
+    margin-top: 10px;
+}
+
+.box .click {
+    position: fixed;
+    bottom: 100px;
+    right: 300px;
+}
+
+.box .click ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.box .click ul li {
+    width: 30px;
+    margin-bottom: 10px;
+}
+
+.box .click ul li .iconfont {
+    font-size: 25px;
+}
+
+.box .click ul li .iconfont:hover {
+    cursor: pointer;
+}
+
+.box .click ul li p {
+    display: block;
+    color: gray;
+    font-size: 13px;
+}
+
+.box .click ul li:nth-last-child(1) {
+    position: relative;
+    top: 50px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #FDE9B1;
+    text-align: center;
+    line-height: 45px;
+}
+
+@keyframes likeAnimation {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.2) rotate(5deg);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(-5deg);
+    }
+
+    75% {
+        transform: scale(1.2) rotate(5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes unlikeAnimation {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(0.8) rotate(-5deg);
+    }
+
+    50% {
+        transform: scale(0.8) rotate(5deg);
+    }
+
+    75% {
+        transform: scale(0.8) rotate(-5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.click #like.liked {
+    color: #FF957F;
+    animation: likeAnimation 0.3s ease;
+}
+
+.click #like.unlike {
+    color: gray;
+    animation: unlikeAnimation 0.3s ease;
+}
+
+.liked {
+    color: #FF957F;
+}
+
+.unlike {
+    color: gray;
+}

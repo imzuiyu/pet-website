@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/他人主页.css">
+    <link rel="stylesheet" href="../iconfont/iconfont.css">
+    <title>社区-他人主页</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="nav">
+            <a href="../html/百科主页面2.html" class="nav-item">百科</a>
+            <a href="../html/社区-主页推荐.html" class="nav-item active">社区</a>
+            <a href="#" class="nav-item">健康管理</a>
+            <a href="#" class="nav-item">爱心收养</a>
+        </div>
+    </div>
+    <div class="box">
+        <div class="left-box" id="leftbox">
+            <ul>
+                <li class="navleft-active"><a href="./社区-主页推荐.html"><span
+                            class="iconfont icon-shouye6"></span><span>主页</span></a>
+                </li>
+                <li><a href="#"><span class="iconfont icon-shoucang"></span><span>关注</span></a></li>
+            </ul>
+            <!-- 新增按钮组 -->
+            <div class="button-group">
+                <a href="#" class="nav-btn">
+                    <span class="iconfont icon-pinglun"></span>
+
+                </a>
+                <a href="#" class="nav-btn" id="mycenter">
+                    <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                        id="hoverImg">
+                </a>
+                <ul id="mycenter-dropdown" class="dropdown" style="display: none;">
+                    <li><a href="./社区-发布图文.html">发布</a></li>
+                    <li><a href="./社区-个人中心.html">个人中心</a></li>
+                    <li><a href="#">反馈</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="center">
+            <div class="background">
+                <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/back01.jpeg">
+            </div>
+            <div class="user">
+                <div class="avatar-container">
+                    <img id="avatar"
+                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                        alt="Avatar">
+                    <button class="change-avatar-btn" style="display: none;">更改头像</button>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                </div>
+
+                <p>猫抓板</p>
+                <div class="follow">
+                    <button>关注</button>
+                    <button>发消息</button>
+                </div>
+
+            </div>
+            <div class="userintro">
+                <p><span class="iconfont icon-ip"></span>IP:上海</p>
+                <p><span class="iconfont icon-qiyejianjie"></span>简介：<span class="text">猫狗双全的人生赢家</span>
+                </p>
+                <p><span class="iconfont icon-chongwugutou"></span>宠物：<span class="text">大儿小胖，二儿泡泡</span></p>
+            </div>
+
+
+            <div class="histroy">
+                <ul class="choose">
+                    <li class="active2">
+                        <a href=" #">他的文章</a>
+                        <hr>
+                    </li>
+                    <li>
+                        <a href=" #">他的图文</a>
+                        <hr style="display: none;">
+                    </li>
+                    <li>
+                        <a href=" #">他点赞的文章</a>
+                        <hr style="display: none;">
+                    </li>
+                    <li>
+                        <a href=" #">他收藏的文章</a>
+                        <hr style="display: none;">
+                    </li>
+                </ul>
+                <div class="box2">
+                    <div class="write article-box">
+                        <div class="sub">
+                            <p>全部文章</p>
+                            <div class="input-container">
+                                <span class="iconfont icon-sousuo"></span>
+                                <input type="text" class="input" placeholder="搜索文章. . .">
+                            </div>
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="./社区-文章阅读.html" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8304.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="./社区-文章阅读.html" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8305.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="./社区-文章阅读.html" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8301.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="./社区-文章阅读.html" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="write image-box" style="display: none;">
+                        <div class="sub">
+                            <p>全部图文</p>
+                            <div class="input-container">
+                                <span class="iconfont icon-sousuo"></span>
+                                <input type="text" class="input" placeholder="搜索图文. . .">
+                            </div>
+                        </div>
+                        <div class="post-section">
+                            <div class="left">
+                                <div class="post-header">
+                                    <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/c2.jpeg"
+                                        class="avatar">
+                                    <div class="text-container">
+                                        <p>用户名<span class="time">2小时前</span></p>
+                                        <span class="level">发布于广东</span>
+                                    </div>
+                                </div>
+                                <div class="post-content">
+                                    <p>邂逅小可爱们的灵动瞬间！瞧，那两只猫咪在金黄枝叶间亲昵互动，似在分享小秘密；一只猫咪稳立围栏，眼神透着好奇与傲娇，仿佛是在审视自己的“领地”
+                                        ；还有一只穿梭于古朴瓦檐与翠绿枝叶间，尽显俏皮。它们的一举一动，都为这春日景致添了几分萌趣与生机，让人忍不住心生欢喜。</p>
+                                </div>
+                                <div class="post-images">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8303.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8301.jpg">
+                                </div>
+                                <div class="post-interaction">
+                                    <div class="clicks"><button id="liked"><span class="iconfont icon-dianzan"
+                                                id="liked"></span><span class="click">点赞</span></button><span
+                                            class="count" id="liked-num">5</span></div>
+                                    <div class="clicks"><a href="#" id="commentButton"><span
+                                                class="iconfont icon-pinglun"></span><span
+                                                class="click">评论</span></a><span class="count">5</span></div>
+                                    <div class="clicks"><button><span class="iconfont icon-zhuanfa"></span><span
+                                                class="click">转发</span></button><span class="count">5</span></div>
+                                </div>
+                                <!-- <hr id="hr"> -->
+                                <div class="comment" id="comment" style="display: none;">
+                                    <!-- 评论输入区域 -->
+                                    <div class="comment-input">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F01.jpg"
+                                            alt="头像">
+                                        <input type="text" placeholder="发布你的评论..." id="input">
+                                        <a href="#" id="sendButton">发送</a>
+                                    </div>
+                                    <!-- 评论列表 -->
+                                    <div class="comment-list" id="commentList">
+                                        <!-- 单个评论 -->
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-section">
+                            <div class="left">
+                                <div class="post-header">
+                                    <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/c2.jpeg"
+                                        class="avatar">
+                                    <div class="text-container">
+                                        <p>用户名<span class="time">2小时前</span></p>
+                                        <span class="level">发布于广东</span>
+                                    </div>
+                                </div>
+                                <div class="post-content">
+                                    <p>今天过得很好!</p>
+                                </div>
+                                <div class="post-images">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8303.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8301.jpg">
+                                </div>
+                                <div class="post-interaction">
+                                    <div class="clicks"><button id="liked"><span class="iconfont icon-dianzan"
+                                                id="liked"></span><span class="click">点赞</span></button><span
+                                            class="count" id="liked-num">5</span></div>
+                                    <div class="clicks"><a href="#" id="commentButton"><span
+                                                class="iconfont icon-pinglun"></span><span
+                                                class="click">评论</span></a><span class="count">5</span></div>
+                                    <div class="clicks"><button><span class="iconfont icon-zhuanfa"></span><span
+                                                class="click">转发</span></button><span class="count">5</span></div>
+                                </div>
+                                <!-- <hr id="hr"> -->
+                                <div class="comment" id="comment" style="display: none;">
+                                    <!-- 评论输入区域 -->
+                                    <div class="comment-input">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F01.jpg"
+                                            alt="头像">
+                                        <input type="text" placeholder="发布你的评论..." id="input">
+                                        <a href="#" id="sendButton">发送</a>
+                                    </div>
+                                    <!-- 评论列表 -->
+                                    <div class="comment-list" id="commentList">
+                                        <!-- 单个评论 -->
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-section">
+                            <div class="left">
+                                <div class="post-header">
+                                    <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/c2.jpeg"
+                                        class="avatar">
+                                    <div class="text-container">
+                                        <p>用户名<span class="time">2小时前</span></p>
+                                        <span class="level">发布于广东</span>
+                                    </div>
+                                </div>
+                                <div class="post-content">
+                                    <p>今天过得很好!</p>
+                                </div>
+                                <div class="post-images">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8303.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8301.jpg">
+                                </div>
+                                <div class="post-interaction">
+                                    <div class="clicks"><button id="liked"><span class="iconfont icon-dianzan"
+                                                id="liked"></span><span class="click">点赞</span></button><span
+                                            class="count" id="liked-num">5</span></div>
+                                    <div class="clicks"><a href="#" id="commentButton"><span
+                                                class="iconfont icon-pinglun"></span><span
+                                                class="click">评论</span></a><span class="count">5</span></div>
+                                    <div class="clicks"><button><span class="iconfont icon-zhuanfa"></span><span
+                                                class="click">转发</span></button><span class="count">5</span></div>
+                                </div>
+                                <!-- <hr id="hr"> -->
+                                <div class="comment" id="comment" style="display: none;">
+                                    <!-- 评论输入区域 -->
+                                    <div class="comment-input">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F01.jpg"
+                                            alt="头像">
+                                        <input type="text" placeholder="发布你的评论..." id="input">
+                                        <a href="#" id="sendButton">发送</a>
+                                    </div>
+                                    <!-- 评论列表 -->
+                                    <div class="comment-list" id="commentList">
+                                        <!-- 单个评论 -->
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="write like-box" style="display: none;">
+                        <div class="sub">
+                            <p>他点赞的文章</p>
+                            <div class="input-container">
+                                <span class="iconfont icon-sousuo"></span>
+                                <input type="text" class="input" placeholder="搜索文章. . .">
+                            </div>
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8305.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8303.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8304.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="write star-box" style="display: none;">
+                        <div class="sub">
+                            <p>他收藏的文章</p>
+                            <div class="input-container">
+                                <span class="iconfont icon-sousuo"></span>
+                                <input type="text" class="input" placeholder="搜索文章. . .">
+                            </div>
+                        </div>
+                        <ul>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8302.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8303.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8304.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="#" class="a1">
+                                    <img
+                                        src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%8F%91%E5%B8%8301.jpg">
+                                    <h4>《请查收铲屎官指南》</h4>
+                                </a>
+                                <div class="container">
+                                    <a href="#" class="a2">
+                                        <img src="https://petwebsite.oss-cn-guangzhou.aliyuncs.com/images3/%E5%A4%B4%E5%83%8F03.jpg"
+                                            class="image">
+                                    </a>
+                                    <div class="text-container">
+                                        <a href="#" class="a2">
+                                            <p>总之很废柴</p>
+                                        </a>
+                                        <span class="day">发布于 2025-2-23</span>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../js/他人主页.js"></script>
+</body>
+
+</html>

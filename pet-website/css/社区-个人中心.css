@@ -1,0 +1,945 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: "alimama";
+    src: url('../AlimamaFangYuanTiVF-Thin.ttf');
+}
+
+.nav {
+    margin: auto;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    padding: 7px 18px;
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+
+}
+
+.nav-item.active {
+    background-color: #ffe0e0;
+    /* 类似截图中百科按钮的背景色，可根据需要调整 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+input:focus {
+    outline: none;
+}
+
+.box {
+    display: flex;
+    margin-top: 30px;
+}
+
+.left-box {
+    margin-left: 150px;
+    margin-right: 100px;
+    display: flex;
+    flex-direction: column;
+    width: 120px;
+    /* 明确设置 left-box 的宽度 */
+}
+
+.left-box .button-group ul {
+    /* width: 120px; */
+    position: relative;
+    left: 50px;
+    top: -50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.left-box .button-group ul li {
+    height: 20px;
+    padding: 10px;
+
+}
+
+.left-box .button-group ul li:hover {
+    background-color: #FFDED6;
+}
+
+
+.left-box ul li a {
+    display: block;
+    width: 100px;
+    font-size: 16px;
+}
+
+.left-box .iconfont {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.left-box ul li {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+
+}
+
+.left-box img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    /* border: 3px solid rgba(233, 233, 115, 0.8); */
+}
+
+.button-group {
+    margin-top: 350px;
+    /* 关键属性：将按钮推到容器底部 */
+    padding-left: 20px;
+    /* 新增保持间距 */
+
+}
+
+.button-group a {
+    width: 40px;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s;
+}
+
+
+.nav-btn .iconfont {
+    font-size: 40px;
+}
+
+.navleft-active {
+    background-color: #FDE9B1;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.left-box ul li:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.background {
+    width: 850px;
+    height: 250px;
+    background-color: #fff1c9;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.background img {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 130%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: -35px;
+    margin-left: 35px;
+}
+
+.user .avatar-container .change-avatar-btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 70px;
+    height: 70px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.avatar-container {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 171, 0.5);
+}
+
+.avatar-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-container img:hover+.change-avatar-btn,
+.change-avatar-btn:hover {
+    display: block;
+}
+
+
+
+.user img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.user p {
+    margin-top: 20px;
+    margin-left: 15px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.userintro {
+    position: relative;
+    top: -35px;
+    margin-left: 35px;
+    margin-top: 15px;
+}
+
+.userintro p {
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.userintro .iconfont {
+    position: relative;
+    top: 3px;
+    font-size: 20px;
+    margin-right: 7px;
+}
+
+.userintro .icon-bianji {
+    margin-left: 15px;
+    font-size: 15px;
+    /* display: none; */
+}
+
+.userintro .icon-bianji:hover {
+    cursor: pointer;
+}
+
+.userintro p:nth-child(2):hover.icon-bianji,
+.userintro p:nth-child(3):hover.icon-bianji {
+    display: inline;
+}
+
+.custom-popup {
+    width: 300px;
+    height: 120px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    text-align: center;
+    display: none;
+}
+
+.custom-popup p {
+    margin-bottom: 12px;
+    font-family: 'alimama';
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.custom-popup textarea {
+    width: 80%;
+    border-radius: 7px;
+    margin-bottom: 13px;
+    font-size: 15px;
+    line-height: 2.2;
+    padding-left: 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    resize: none;
+    border: 2px rgb(188, 188, 188) solid;
+}
+
+.custom-popup textarea:focus {
+    outline: none;
+}
+
+.popup-content1 {
+    display: none;
+}
+
+.popup-content2 {
+    display: none;
+}
+
+.custom-popup .button {
+    width: 200px;
+    display: flex;
+    margin: 0 auto;
+    width: 70%;
+    justify-content: space-between;
+}
+
+.custom-popup button {
+    padding: 8px 22px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: 'alimama';
+    font-weight: 500;
+    border-radius: 7px;
+}
+
+.custom-popup button:hover {
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+.confirm-btn {
+    /* color: #FF957F; */
+    background-color: #FFDED6;
+}
+
+.cancel-btn {
+    /* color: gray; */
+    background-color: aliceblue;
+}
+
+.histroy {
+    box-sizing: border-box;
+    width: 850px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    position: relative;
+    top: -15px;
+}
+
+.histroy ul {
+    display: flex;
+}
+
+.histroy .choose hr {
+    margin-top: 10px;
+}
+
+.histroy ul li {
+    margin-right: 30px;
+}
+
+.histroy .choose li a {
+    font-family: 'alimama';
+    font-weight: 500;
+}
+
+.sub {
+    width: 100%;
+    margin-top: 15px;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.sub p {
+    font-family: 'alimama';
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.input-container {
+    position: relative;
+    display: inline-block;
+}
+
+
+.sub input {
+    padding-left: 30px;
+    padding-right: 5px;
+    width: 120px;
+    height: 25px;
+    border: 2px solid #ccc;
+    border-radius: 7px;
+    margin-right: 120px;
+    overflow: hidden;
+}
+
+.iconfont.icon-sousuo {
+    position: absolute;
+    left: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.histroy ul .active2 a {
+    color: #FF957F;
+}
+
+.histroy ul .active2 hr {
+    border: none;
+    border-top: 1px solid #FF957F;
+}
+
+.histroy ul a:hover {
+    color: #FF957F;
+}
+
+.box2 .write ul {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.box2 .write ul li {
+    width: 220px;
+    margin-right: 20px;
+}
+
+.box2 ul li:nth-child(3)~li {
+    margin-top: 25px;
+}
+
+.box2 .write ul li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+
+}
+
+.write ul li .a1 img {
+    width: 220px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.write ul li h4 {
+    white-space: nowrap;
+    /* 防止文本换行 */
+    overflow: hidden;
+    /* 隐藏超出部分 */
+    text-overflow: ellipsis;
+    /* 超出部分用省略号表示 */
+    max-width: 220px;
+    /* 根据实际情况调整最大宽度 */
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.image {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.day {
+    color: gray;
+    font-size: 12px;
+}
+
+.text-container p {
+    font-size: 13px;
+    color: #8b8b8b;
+}
+
+.write ul li .writor {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    /* background-color: antiquewhite; */
+}
+
+.write ul li .a2 img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+/* .image-box {
+    border: gainsboro 1px solid;
+    border-radius: 15px;
+    padding-left: 30px;
+    padding-top: 20px;
+} */
+
+.post-section {
+    margin-right: 7px;
+    margin-bottom: 10px;
+    display: flex;
+    /* margin-left: 15px; */
+    /* background-color: aquamarine; */
+    width: 470px;
+    border: 1px solid #ddd;
+    /* 初始时设置为透明边框 */
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px 20px 10px 20px;
+}
+
+.post-section.show-border {
+    border-color: #ccc;
+    /* 点击评论后显示的边框颜色 */
+}
+
+.post-section hr {
+    width: 430px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* 新增点赞动效和颜色变化样式 */
+.post-interaction .liked .icon-dianzan,
+.post-interaction .liked .click,
+.post-interaction .liked+.count {
+    color: #FF957F;
+}
+
+.post-interaction #liked.liked,
+.post-interaction .liked+.count {
+    color: #FF957F;
+    animation: likeAnimation 0.3s ease;
+}
+
+/* 新评论点赞动效和颜色变化样式 */
+.comment-item .liked .icon-dianzan,
+.comment-item .liked .click,
+.comment-item .liked+.count {
+    color: #FF957F;
+}
+
+.comment-item #liked.liked,
+.comment-item .liked+.count {
+    color: #FF957F;
+    animation: likeAnimation 0.3s ease;
+}
+
+@keyframes likeAnimation {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(1.2) rotate(5deg);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(-5deg);
+    }
+
+    75% {
+        transform: scale(1.2) rotate(5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.post-interaction #liked.unliked {
+    color: gray;
+    /* 取消点赞时的颜色 */
+    animation: unlikeAnimation 0.3s ease;
+}
+
+.comment-item #liked.unliked {
+    color: gray;
+    /* 取消点赞时的颜色 */
+    animation: unlikeAnimation 0.3s ease;
+}
+
+@keyframes unlikeAnimation {
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: scale(0.8) rotate(-5deg);
+    }
+
+    50% {
+        transform: scale(0.8) rotate(5deg);
+    }
+
+    75% {
+        transform: scale(0.8) rotate(-5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+.time {
+    margin-left: 10px;
+    margin-top: 5px;
+    color: gray;
+    font-size: 13px;
+}
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.text-container p {
+    font-size: 15px;
+}
+
+.recommend-section .text-container span {
+    white-space: nowrap;
+    /* 防止文本换行 */
+    overflow: hidden;
+    /* 隐藏超出部分 */
+    text-overflow: ellipsis;
+    /* 超出部分用省略号表示 */
+    max-width: 180px;
+    /* 根据实际情况调整最大宽度 */
+    /* background-color: #fff; */
+}
+
+.level {
+    color: gray;
+    font-size: 12px;
+}
+
+.post-content {
+    margin-bottom: 10px;
+}
+
+.post-content p {
+    width: 100%;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    line-height: 1.5em;
+    /* max-height: 4.5em; */
+    overflow: hidden;
+    text-align: justify;
+}
+
+.post-content p.expanded {
+    max-height: none;
+}
+
+.post-content button {
+    border: none;
+    cursor: pointer;
+    color: #ff9c31;
+    background-color: #fff;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.expand-btn,
+.collapse-btn {
+    display: none;
+}
+
+.modal {
+    display: none;
+    /* 默认隐藏 */
+    position: fixed;
+    z-index: 5;
+    left: 50%;
+    top: 50%;
+    width: 70%;
+    height: 80%;
+    overflow: auto;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* 半透明背景 */
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.modal-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+    user-select: none;
+    z-index: 10;
+}
+
+.modal-arrow-left {
+    left: 20px;
+}
+
+.modal-arrow-right {
+    right: 20px;
+}
+
+.modal-index {
+    position: absolute;
+    top: 25px;
+    left: 35px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #fff;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.post-images img {
+    width: 130px;
+    height: 100px;
+    margin-right: 1px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.post-images img:hover {
+    cursor: zoom-in;
+}
+
+.post-interaction {
+    margin-top: 10px;
+    /* margin-bottom: 10px; */
+    display: flex;
+}
+
+.post-interaction span {
+    font-size: 14px;
+    color: gray;
+}
+
+.post-interaction .iconfont {
+    font-size: 16px;
+    color: #333;
+    margin-right: 3px;
+}
+
+.post-interaction .click {
+    margin-right: 5px;
+}
+
+.post-interaction button {
+    border: none;
+    cursor: pointer;
+    background-color: white;
+}
+
+.clicks {
+    margin-right: 7px;
+}
+
+.clicks:nth-child(3) {
+    margin-left: 170px;
+}
+
+.post-interaction #liked {
+    animation: likeAnimation 0.3s ease;
+}
+
+@keyframes likeAnimation {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.post-section hr {
+    margin-bottom: 20px;
+}
+
+.comment {
+    padding-left: 5px;
+}
+
+/* 评论输入区域 */
+.comment-input {
+    display: flex;
+    align-items: center;
+    /* background-color: #e0f2f1; */
+    padding: 10px;
+    border-radius: 5px;
+    /* margin-bottom: 15px; */
+}
+
+.comment-input img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.comment-input input {
+    /* flex: 1; */
+    width: 250px;
+    padding: 10px;
+    border: 2px #d8d8d8 solid;
+    border-radius: 15px;
+    outline: none;
+    /* background: transparent; */
+}
+
+.comment-input a {
+    display: block;
+    padding: 7px;
+    width: 50px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #d9ebff;
+    margin-left: 10px;
+}
+
+.comment-input a:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comment-input input.highlight {
+    border-color: #d9ebff;
+    /* 高亮时的边框颜色 */
+    box-shadow: 0 0 5px #cde4ff(231, 243, 255, 0.5);
+    /* 添加阴影效果，增强高亮感 */
+}
+
+/* 单个评论 */
+.comment-item {
+    display: flex;
+    align-items: flex-start;
+    /* background-color: #e0f2f1; */
+    padding-left: 10px;
+    border-radius: 5px;
+    margin-bottom: 0;
+}
+
+.comment-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.comment-item .text-container {
+    background-color: #e0f2f1;
+    border-radius: 10px;
+    width: 300px;
+    /*为什么增加不了 */
+    padding: 10px;
+}
+
+.comment-content {
+    /* flex: 1; */
+    width: 300px;
+}
+
+.comment-content .level {
+    margin-top: 5px;
+    font-size: 14px;
+
+}
+
+.comment .post-interaction {
+    margin-left: 50px;
+}
+
+.comment .comment-content input {
+    /* flex: 1; */
+    width: 230px;
+    padding: 10px;
+    border: 2px #d8d8d8 solid;
+    border-radius: 15px;
+    outline: none;
+    margin-left: 45px;
+    margin-bottom: 10px;
+    /* background: transparent; */
+}
+
+.comment .comment-content input.highlight {
+    border-color: #d9ebff;
+    /* 高亮时的边框颜色 */
+    box-shadow: 0 0 5px #cde4ff(231, 243, 255, 0.5);
+    /* 添加阴影效果，增强高亮感 */
+}
+
+.count {
+    margin-right: 10px;
+}
+
+.icon {
+    margin-right: 5px;
+}

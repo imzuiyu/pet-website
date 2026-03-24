@@ -1,0 +1,605 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: "alimama";
+    src: url('../AlimamaFangYuanTiVF-Thin.ttf');
+}
+
+.nav {
+    margin: auto;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    padding: 7px 18px;
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+
+}
+
+.nav-item.active {
+    background-color: #ffe0e0;
+    /* 类似截图中百科按钮的背景色，可根据需要调整 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+ul {
+    list-style: none;
+}
+
+.box {
+    display: flex;
+    margin-top: 30px;
+}
+
+.left-box {
+    margin-left: 150px;
+    margin-right: 100px;
+    display: flex;
+    flex-direction: column;
+    width: 120px;
+    /* 明确设置 left-box 的宽度 */
+}
+
+.left-box .button-group ul {
+    /* width: 120px; */
+    position: relative;
+    left: 50px;
+    top: -50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.left-box .button-group ul li {
+    height: 20px;
+    padding: 10px;
+
+}
+
+.left-box .button-group ul li:hover {
+    background-color: #FFDED6;
+}
+
+.right-box {
+    margin-left: 200px;
+    /* 这里设置的值要根据 left-box 的实际宽度调整，包括其 margin 等 */
+}
+
+.left-box ul li a {
+    display: block;
+    width: 100px;
+    font-size: 16px;
+}
+
+.left-box .iconfont {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.left-box ul li {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+
+}
+
+.left-box img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.button-group {
+    margin-top: 350px;
+    /* 关键属性：将按钮推到容器底部 */
+    padding-left: 20px;
+    /* 新增保持间距 */
+    position: relative;
+
+}
+
+.button-group a {
+    width: 40px;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s;
+}
+
+
+.nav-btn .iconfont {
+    font-size: 40px;
+}
+
+.navleft-active {
+    background-color: #FDE9B1;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.left-box ul li:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.center {
+    width: 950px;
+    height: 600px;
+    border-radius: 15px;
+    background-color: #fff1cc;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.banner {
+    width: 890px;
+    height: 540px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.banner ul .active2 a {
+    color: #FF957F;
+    font-family: 'alimama';
+}
+
+
+.banner ul .active2 hr {
+    border: none;
+    border-top: 1px solid #FF957F;
+}
+
+.banner ul {
+    display: flex;
+}
+
+.banner ul li {
+    margin-right: 30px;
+}
+
+.banner ul li a {
+    font-family: 'alimama';
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.banner ul li hr {
+    margin-top: 10px;
+}
+
+.banner ul li a:hover {
+    color: #FF957F;
+}
+
+.foot {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.emoji-container {
+    position: absolute;
+    top: 37px;
+    left: 150px;
+    width: 190px;
+    flex-wrap: wrap;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+.emoji-container span {
+    font-size: 20px;
+    /* margin-right: 5px; */
+    cursor: default;
+}
+
+.emoji-container span:hover {
+    background-color: #ddd;
+}
+
+.write {
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.write textarea {
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    resize: none;
+    line-height: 1.5;
+    color: #333;
+}
+
+.write textarea::placeholder {
+    color: #999;
+}
+
+
+.tag-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    background: #ddd;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+}
+
+.count-text {
+    font-size: 13px;
+    color: #999;
+    margin-right: 50px;
+}
+
+.count-text.exceed {
+    color: #FF957F;
+}
+
+.photo {
+    position: relative;
+    height: 270px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+
+.photo input[type="file"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.photo .iconfont {
+    font-size: 40px;
+    color: #999;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.photo p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* .photo .thumbnail-inner {
+    width: 330px;
+    height: 220px;
+    background-color: #FDE9B1;
+} */
+
+.photo .thumbnail-inner .add-photo-box {
+    width: 90px;
+    height: 90px;
+    border: 2px dashed #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo .thumbnail-inner .add-photo-box .iconfont {
+    font-size: 30px;
+    color: #ddd;
+}
+
+.photo-contain {
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    margin-top: 15px;
+}
+
+.write-total {
+    width: 60%;
+}
+
+.write-total .title {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.write-title {
+    width: 65%;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 5px;
+    /* margin-top: 20px; */
+}
+
+.write-title textarea {
+    width: 100%;
+    height: 25px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    resize: none;
+    line-height: 1.5;
+    color: #333;
+}
+
+.write-title textarea::placeholder {
+    color: #999;
+}
+
+
+
+
+.write-title .count-text {
+    font-size: 13px;
+    color: #999;
+    margin-left: 230px;
+}
+
+.write-content {
+    position: relative;
+    margin: 10px auto;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    height: 270px;
+
+}
+
+.write-content textarea {
+    width: 100%;
+    height: 270px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    resize: none;
+    line-height: 1.5;
+    color: #333;
+}
+
+.write-content textarea::placeholder {
+    color: #999;
+}
+
+.write-content button {
+    position: relative;
+    top: 20px;
+    left: -10px;
+}
+
+.word-count {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: #999;
+    font-size: 12px;
+}
+
+.count-text.exceed {
+    color: #FF957F;
+}
+
+.photo-total {
+    width: 30%;
+    margin-right: 70px;
+}
+
+.photo-total .photo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    /* 保持图片比例并填充 */
+}
+
+
+.photo-total .photo.has-image .iconfont,
+.photo-total .photo.has-image p {
+    display: none;
+}
+
+.photo-total .title {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.thumbnail-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.thumbnail {
+
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+    cursor: move;
+}
+
+.thumbnail img,
+.thumbnail video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    background: gray;
+    color: white;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+}
+
+.change2 .delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    background: gray;
+    color: white;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.banner .end {
+    width: 100%;
+    text-align: right;
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+}
+
+.banner .end button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.banner .end button:nth-child(1) {
+    width: 60px;
+    background-color: #ffc8bd;
+}
+
+.custom-popup {
+    width: 310px;
+    /* height: 250px; */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.popup-content {
+    text-align: left;
+}
+
+.popup-content select {
+    border-radius: 10px;
+    border: 2px #ddd solid;
+    width: 150px;
+    height: 35px;
+    margin-left: 15px;
+    margin-bottom: 15px;
+}
+
+.popup-content select:focus {
+    border-color: rgb(222, 239, 255);
+    outline: none;
+}
+
+.visibility,
+.place,
+.publish-time span {
+    font-family: 'alimama';
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.publish-time label {
+    font-family: 'alimama';
+    font-weight: 500;
+}
+
+.publish-time {
+    margin-bottom: 18px;
+}
+
+.publish-time input {
+    margin-left: 10px;
+}
+
+.popup-content .button {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+
+.popup-content button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: 'alimama';
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.confirm-btn {
+    background: #ffc8bd;
+    color: white;
+}
+
+.cancel-btn {
+    background-color: aliceblue;
+}

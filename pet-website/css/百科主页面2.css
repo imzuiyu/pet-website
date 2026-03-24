@@ -1,0 +1,746 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: "alimama";
+    src: url('../AlimamaFangYuanTiVF-Thin.ttf');
+}
+
+ul {
+    list-style: none;
+}
+
+.nav {
+    margin: auto;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    padding: 7px 18px;
+    border-radius: 15px;
+    transition: background-color 0.3s ease;
+
+}
+
+.nav-item.active {
+    background-color: #ffe0e0;
+    /* 类似截图中百科按钮的背景色，可根据需要调整 */
+    color: black;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.largest {
+    display: flex;
+    margin-top: 30px;
+}
+
+.sort {
+    width: 150px;
+    /* background-color: aliceblue; */
+    margin-left: 170px;
+    position: fixed;
+    z-index: 7;
+}
+
+.sort h2 {
+    text-align: right;
+
+}
+
+.sort h2,
+.sort .pet-title,
+.sort .sub-item {
+    font-family: 'alimama';
+    font-weight: 600;
+
+}
+
+.pet-item {
+    margin: 10px 0;
+}
+
+.pet-item .pet-item {
+    margin-top: 0;
+}
+
+.pet-title {
+    position: relative;
+    /* padding-right: 20px; */
+    cursor: pointer;
+    text-align: right;
+}
+
+.pet-title:nth-child(2) {
+    margin-bottom: 10px;
+}
+
+.pet-type {
+    list-style: none;
+    padding-left: 70px;
+    display: none;
+}
+
+.pet-type .pet-type {
+    padding-left: 0px;
+}
+
+.pet-active {
+    background-color: #FDE9B1;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* 图标旋转样式 */
+.icon-daosanjiao {
+    display: inline-block;
+    transition: transform 0.3s ease;
+    rotate: 180deg;
+}
+
+.icon-daosanjiao.rotate {
+    transform: rotate(180deg);
+}
+
+.sub-item {
+    padding: 5px 0;
+    text-align: right;
+    padding-right: 15px;
+    margin: 3px 0;
+}
+
+.sub-item:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.box {
+    position: relative;
+    width: 1080px;
+    /* margin-left: 150px; */
+    margin: 10px auto;
+
+}
+
+.cat {
+    width: 500px;
+    margin: 0 auto;
+    display: flex;
+    position: relative;
+    z-index: 1;
+}
+
+.cat h1,
+.cat h2 {
+    font-family: 'alimama';
+    display: block;
+    color: #444;
+}
+
+
+.mini-intro .mini-ul {
+    width: 400px;
+    list-style: none;
+    background-color: #fef0c7;
+    margin-top: 30px;
+    padding-left: 30px;
+    padding-top: 10px;
+    height: 100px;
+    position: relative;
+    /* 确保 z-index 生效 */
+    z-index: 1;
+    /* 设置较低的层级 */
+}
+
+.dogbox .mini-intro .mini-ul {
+    width: 340px;
+}
+
+.lizardbox .mini-intro .mini-ul {
+    width: 380px;
+}
+
+.mini-intro .mini-ul .mini-li {
+    margin-top: 10px;
+}
+
+.mini-intro .mini-ul .mini-li p {
+    font-family: 'alimama';
+    font-weight: 600;
+    color: #444;
+}
+
+.mini-intro .mini-ul .mini-li .iconfont {
+    font-size: 15px;
+    color: #F9AB5D;
+    margin-right: 10px;
+}
+
+.cat .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cat .image {
+    width: 220px;
+    height: 228px;
+    /* background-color: rgba(0, 0, 0, 0); */
+    position: absolute;
+    /* bottom: 10px; */
+    right: 0;
+    z-index: 3;
+}
+
+.dogbox .cat .image {
+    right: 45px;
+    bottom: -25px;
+}
+
+.hamsterbox .cat .image {
+    width: 200px;
+    height: 208px;
+    right: 45px;
+    bottom: 0;
+}
+
+.guineapigbox .cat img {
+    width: 300px;
+    height: 308px;
+}
+
+.guineapigbox .cat .image {
+    right: 75px;
+}
+
+.turtlebox .cat .image {
+    right: 50px;
+    bottom: 25px;
+}
+
+.turtlebox .cat img {
+    width: 300px;
+    height: 308px;
+}
+
+.lizardbox .cat img {
+    width: 70%;
+    height: 90%;
+}
+
+.lizardbox .cat .image {
+    right: -20px;
+}
+
+.fishbox .cat img {
+    width: 80%;
+    height: 90%;
+}
+
+.lizardbox .cat .image {
+    right: 25px;
+    bottom: -30px;
+}
+
+.snakebox .cat .image {
+    right: 25px;
+    bottom: -15px;
+}
+
+.cat-ch {
+    width: 450px;
+    margin: 30px auto;
+    /* background-color: #FDE9B1; */
+}
+
+.cat-ch ul {
+    list-style: none;
+    /* background-color: #ffb1b1; */
+    display: flex;
+    justify-content: space-around;
+}
+
+.cat-ch ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.cat-ch ul li a p {
+    margin-top: 5px;
+}
+
+.cat-ch ul li .circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #FDE9B1;
+}
+
+.intro {
+    width: 600px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.title {
+    font-family: 'alimama';
+}
+
+.intro .title {
+    display: block;
+    margin-bottom: 30px;
+}
+
+.intro ul {
+    list-style: none;
+}
+
+
+.intro ul li p {
+    /* text-align: left; */
+    text-indent: 2em;
+    line-height: 30px;
+    letter-spacing: 1px;
+}
+
+.intro .title {
+    position: relative;
+    display: inline-block;
+}
+
+.intro .title h3 {
+    display: inline-block;
+}
+
+.intro .title hr {
+    position: absolute;
+    top: calc(100% + 5px);
+    /* 把 hr 放到 h3 下方，2px 是间隔，可按需调整 */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    border: none;
+    border-top: 2px solid #6b6b6b;
+    margin: 0 auto;
+}
+
+.intro .title hr:nth-child(3) {
+    width: 110px;
+}
+
+.graph {
+    /* background-color: aliceblue; */
+    width: 490px;
+    margin: 0 auto;
+}
+
+.graph .graph-ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.icon-youjiantou {
+    margin-right: 35px;
+}
+
+
+.graph .graph-ul .side-card .iconfont:hover {
+    cursor: pointer;
+}
+
+.graph .graph-ul .side-card {
+    width: 80px;
+    text-align: center;
+    margin-right: 25px;
+}
+
+.intro .graph .graph-ul .side-card p {
+    text-indent: 0;
+    font-family: 'alimama';
+    font-weight: 600;
+}
+
+.graph .graph-ul .side-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* background-color: #FDE9B1;  */
+}
+
+.side-card img:hover {
+    cursor: pointer;
+}
+
+.main-intro {
+    margin: 10px auto;
+    height: 200px;
+    width: 490px;
+    background-color: #f5f5f5;
+    overflow: hidden;
+
+    padding-right: 0px;
+    box-sizing: border-box;
+}
+
+.main-intro .image {
+    margin-right: 10px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.main-intro .image img {
+    width: 200px;
+    height: 135px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.main-intro .image p {
+    font-family: 'alimama';
+    font-weight: 600;
+}
+
+.main-intro .main-ul li {
+    text-align: left;
+    /* border-radius: 3px; */
+    /* margin: 0 auto; */
+    display: flex;
+}
+
+.main-intro .main-ul li p {
+    text-indent: 0em;
+    margin-bottom: 7px;
+}
+
+.main-intro .main-ul li .text {
+    height: 200px;
+    overflow-y: auto;
+}
+
+/* .total {
+    margin-top: 60px;
+} */
+
+.total .cat-brief {
+    margin-top: 60px;
+    width: 600px;
+    margin-bottom: 60px;
+}
+
+.total .cat-brief p {
+    text-align: center;
+    line-height: 30px;
+}
+
+
+.intext p {
+    margin-bottom: 10px;
+}
+
+.intext {
+    margin-bottom: 15px;
+}
+
+
+#content {
+    position: relative;
+    margin: 0 auto;
+    width: 600px;
+    line-height: 23px;
+    text-align: justify;
+    letter-spacing: 1px;
+}
+
+#content h3 {
+    /* position: relative; */
+    font-family: 'alimama';
+    text-align: center;
+    /* margin-bottom: 30px; */
+    margin-top: 60px;
+}
+
+#content h4 {
+    font-family: 'alimama';
+    text-align: center;
+    margin-bottom: 25px;
+    margin-top: 30px;
+}
+
+#content hr {
+    width: 90px;
+    height: 0;
+    top: calc(100% + 5px);
+    /* border: none; */
+    border-top: 2px solid #6b6b6b;
+    margin: 0 auto;
+    margin-top: 5px;
+}
+
+.list {
+    position: fixed;
+    top: 450px;
+    right: 250px;
+    list-style: none;
+    opacity: 1;
+    text-align: center;
+}
+
+.list li:hover {
+    cursor: pointer;
+    color: #F9AB5D;
+
+}
+
+.list .active {
+    color: #F9AB5D;
+}
+
+.box ul.box-active {
+    display: block;
+}
+
+.box ul {
+    display: none;
+}
+
+#backTop {
+    cursor: pointer;
+}
+
+.chat {
+    position: fixed;
+    top: 150px;
+    right: 0;
+}
+
+.chat .image {
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+}
+
+.chat img {
+    width: 100px;
+}
+
+.chat img:hover {
+    cursor: pointer;
+}
+
+.chat .image:hover+.choose {
+    opacity: 1;
+}
+
+.choose {
+    align-items: left;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.choose span1 {
+    display: inline-block;
+    font-size: 13px;
+    color: #8a8a8a;
+    margin-bottom: 5px;
+}
+
+.choose span1:nth-child(2) {
+    margin-left: 80px;
+}
+
+.choose span1:nth-child(2):hover {
+    cursor: pointer;
+}
+
+.choose ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.choose ul li {
+    display: inline-block;
+    font-size: 13px;
+    border-radius: 10px;
+    padding: 7px 10px;
+    background-color: aliceblue;
+    color: #6b6b6b;
+    margin-bottom: 7px;
+}
+
+.choose ul li:hover {
+    cursor: pointer;
+}
+
+.choose input {
+    border: none;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    padding: 7px 10px;
+    outline: none;
+    font-size: 13px;
+}
+
+.choose button {
+    border: none;
+    padding: 7px 7px;
+    background-color: white;
+}
+
+.choose button:hover {
+    color: cornflowerblue;
+}
+
+
+.user-message {
+    color: white;
+    background: linear-gradient(135deg, #b5ccff, #dfcbff);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    max-width: 80%;
+    align-self: flex-end;
+}
+
+.ai-message {
+    color: black;
+    /* background: #f0f0f0; */
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(246, 246, 246);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 5px 0;
+    max-width: 80%;
+    align-self: flex-start;
+}
+
+/* 整体聊天窗口样式 */
+.chat-container {
+    position: fixed;
+    right: 0;
+    width: 370px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 3px 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    z-index: 10;
+}
+
+/* 聊天窗口头部样式 */
+.chat-header {
+    padding: 15px;
+    background: linear-gradient(#ffc6c0,
+            #ffefb5);
+    color: #212011;
+    font-size: 18px;
+    cursor: move;
+}
+
+.chat-messages {
+    height: 350px;
+    overflow-y: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 15px;
+    animation: fadeIn 0.3s ease;
+}
+
+
+.input-area {
+    padding: 0 20px;
+    display: flex;
+
+}
+
+#user-input {
+    width: 250px;
+    margin-right: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    background-color: #f3f3f3;
+}
+
+#send-button {
+    padding: 7px 30px;
+    background: linear-gradient(#b5ccff, #dfcbff);
+
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.input-area .icon-jijianfasong-xianxing {
+    font-size: 25px;
+}
+
+#send-button:hover {
+    background-color: #34495e;
+}
+
+/* 预设问题区域样式 */
+.preset-questions {
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* 预设问题按钮样式 */
+.preset-question {
+    padding: 8px 15px;
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 7px;
+}
+
+
+/* 预设问题按钮悬停样式 */
+.preset-question:hover {
+    background-color: #e0e0e0;
+}
+
+/* 消息淡入动画 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
